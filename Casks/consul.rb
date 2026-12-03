@@ -1,13 +1,13 @@
 cask "consul" do
-  version "2.2.0"
+  version "2.2.1"
 
   on_arm do
-    sha256 "fde826d51404d4c9beb79f30166167e92c119c0eebb96d15eb0b6e0d6711d37b"
+    sha256 "77af45a43288677f608117b20211573fa95d5caf0c895e759ce3bdb8f5732998"
 
     url "https://getconsul.app/releases/Consul-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "93d545afba24b0a77850352cc5f065bfe7ea59d123f8961449a2fc9eb4800efa"
+    sha256 "80bdfd360eff3d598cf6d5022b02990982d46cc7ceef4d8fcb390a8430ed7322"
 
     url "https://getconsul.app/releases/Consul-#{version}-x86_64.dmg"
   end
